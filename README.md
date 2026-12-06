@@ -76,3 +76,7 @@ berpindah tab:
 
 Kadar racun memakai satuan fiksi "unit Ashby" dan alur medisnya hanya memakai fakta umum; permainan tidak
 memuat takaran atau cara memperoleh racun.
+
+## Lisensi
+
+Proyek ini berlisensi MIT. Lihat berkas [LICENSE](LICENSE).
